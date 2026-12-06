@@ -1,6 +1,6 @@
 ![](https://github.com/nopal-fz/Nopal-Fz/blob/main/Header-image.png)
 
-<h3 align="center">Naufal Faiz Nugraha — AI Engineer & Data Scientist</h3>
+<h3 align="center">Naufal Faiz Nugraha - AI Engineer & Data Scientist</h3>
 <p align="center">Data Science student at UNESA · Sidoarjo, Indonesia · I build LLM/RAG systems and ML pipelines that run beyond the notebook.</p>
 
 <div align="center">
