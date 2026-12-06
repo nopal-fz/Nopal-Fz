@@ -23,7 +23,7 @@
 ### LLM & Agent
 | Project | Summary | Stack |
 |---|---|---|
-| [CRAG-Policy-UNESA](https://github.com/nopal-fz/CRAG-Policy-UNESA) | QA over UNESA's academic policy documents with Corrective RAG: hybrid retrieval (dense + BM25), reranking, query transformation, and abstaining when evidence is insufficient | Qdrant, Ollama, Docker |
+| [CRAG-Policy-UNESA](https://github.com/nopal-fz/CRAG-Policy-UNESA) | QA over UNESA's academic policy documents with Corrective RAG and a 73-question eval suite in CI: rank fusion lifted top-1 retrieval from 0.78 to 0.95 and correct answers from 56% to 70% | Qdrant, Ollama, Groq, LangSmith, GitHub Actions |
 | [AI-Research-Agent](https://github.com/nopal-fz/AI-Research-Agent) | Research agent: topic validation → question generation → web search → source reranking → critic loop → structured report | LangGraph, LangSmith, cross-encoder, pytest, GitHub Actions |
 | [Finance-Assistant-Bot](https://github.com/nopal-fz/Finance-Assistant-Bot) | Telegram expense tracker that parses free-form chat ("makan 45rb"), with scheduled reports, a web dashboard, and an MCP server for AI agents | FastAPI, PostgreSQL, MCP, Groq, Railway |
 
@@ -63,7 +63,7 @@
 
 ## 🌱 Currently working on
 
-- Adding automated evaluation (retrieval recall@k/MRR, faithfulness, abstention accuracy) to CRAG-Policy-UNESA
+- Improving casual-question retrieval and abstention in CRAG-Policy-UNESA
 - LLM observability: tracing latency, tokens, and cost
 
 <hr/>
