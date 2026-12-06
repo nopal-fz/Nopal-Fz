@@ -67,7 +67,3 @@
 - LLM observability: tracing latency, tokens, and cost
 
 <hr/>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nopal-fz&theme=dracula&layout=compact&hide_border=true" />
-</div>
