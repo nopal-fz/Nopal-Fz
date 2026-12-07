@@ -23,7 +23,7 @@
 ### LLM & Agent
 | Project | Summary | Stack |
 |---|---|---|
-| [CRAG-Policy-UNESA](https://github.com/nopal-fz/CRAG-Policy-UNESA) | QA over UNESA's academic policy documents with Corrective RAG and a 73-question eval suite in CI: rank fusion and gate tuning lifted top-1 retrieval from 0.78 to 0.95 and correct answers from 55% to 86% | Qdrant, Ollama, Groq, LangSmith, GitHub Actions |
+| [CRAG-Policy-UNESA](https://github.com/nopal-fz/CRAG-Policy-UNESA) · [demo](https://crag-policy-unesa.streamlit.app/) | QA over UNESA's academic policy documents with Corrective RAG and a 73-question eval suite in CI: rank fusion and gate tuning lifted top-1 retrieval from 0.78 to 0.95 and correct answers from 55% to 86% | Qdrant, Groq, LangSmith, Streamlit, GitHub Actions |
 | [AI-Research-Agent](https://github.com/nopal-fz/AI-Research-Agent) | Research agent: topic validation → question generation → web search → source reranking → critic loop → structured report | LangGraph, LangSmith, cross-encoder, pytest, GitHub Actions |
 | [Finance-Assistant-Bot](https://github.com/nopal-fz/Finance-Assistant-Bot) | Telegram expense tracker that parses free-form chat ("makan 45rb"), with scheduled reports, a web dashboard, and an MCP server for AI agents | FastAPI, PostgreSQL, MCP, Groq, Railway |
 
