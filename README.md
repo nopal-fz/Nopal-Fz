@@ -14,6 +14,7 @@
 ## 🔭 Focus
 
 - **LLM applications:** RAG (hybrid retrieval, reranking, corrective RAG), LangGraph agents, MCP servers
+- **Data science:** credit risk modeling (WoE scorecards, gradient boosting, profit-based cutoffs), A/B testing and causal inference
 - **ML engineering:** model serving with FastAPI, Docker, CI/CD with quality gates, shadow deployment and drift detection
 - **Data:** ETL/ELT pipelines with Airflow and dbt, PostgreSQL, BigQuery
 - **Indonesian NLP:** fine-tuning Transformers (IndoBERT and others) for text classification
@@ -27,10 +28,15 @@
 | [AI-Research-Agent](https://github.com/nopal-fz/AI-Research-Agent) | Research agent: topic validation → question generation → web search → source reranking → critic loop → structured report | LangGraph, LangSmith, cross-encoder, pytest, GitHub Actions |
 | [Finance-Assistant-Bot](https://github.com/nopal-fz/Finance-Assistant-Bot) | Telegram expense tracker that parses free-form chat ("makan 45rb"), with scheduled reports, a web dashboard, and an MCP server for AI agents | FastAPI, PostgreSQL, MCP, Groq, Railway |
 
+### Data Science
+| Project | Summary | Stack |
+|---|---|---|
+| [Credit-Risk-Scoring](https://github.com/nopal-fz/Credit-Risk-Scoring) | Default prediction on 307k Home Credit applicants from 7 tables: SQL features, WoE scorecard vs LightGBM (test AUC 0.752 vs 0.784), cutoff chosen by profit (+7.1% vs approving everyone), SHAP reasons per applicant | DuckDB, LightGBM, scikit-learn, FastAPI, Docker, GitHub Actions |
+| [AB-Test-Email-Campaign](https://github.com/nopal-fz/AB-Test-Email-Campaign) | Analysis of a real 64,000-customer email experiment: SRM and balance checks, Holm-corrected effects, CUPED, segment effects, and an uplift model evaluated by IPW that loses to a simple rule | DuckDB, SciPy, statsmodels, scikit-learn |
+
 ### ML Engineering & MLOps
 | Project | Summary | Stack |
 |---|---|---|
-| [Loan-Default-Mlops](https://github.com/nopal-fz/Loan-Default-Mlops) | Credit risk prediction API whose CI fails automatically when accuracy/F1 drops below threshold | scikit-learn, FastAPI, pytest, GitHub Actions |
 | [Sentiment-Shadow-Deployment](https://github.com/nopal-fz/Sentiment-Shadow-Deployment) | Sentiment analysis for Indonesian social media slang, using shadow deployment to detect slang drift before promoting a new model | Transformers, FastAPI, Docker |
 | [Indonesian Hate Speech Classifier](https://github.com/nopal-fz/End-To-End-Indonesia-Hate-Speech-Classification) | End-to-end from dataset to web app: Transformer fine-tuning, F1 and calibration evaluation, inference API | PyTorch, Transformers, FastAPI, Docker |
 
@@ -64,6 +70,5 @@
 ## 🌱 Currently working on
 
 - Improving casual-question retrieval and abstention in CRAG-Policy-UNESA
-- LLM observability: tracing latency, tokens, and cost
 
 <hr/>
